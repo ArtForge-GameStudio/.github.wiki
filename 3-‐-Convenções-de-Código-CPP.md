@@ -76,3 +76,7 @@ struct FSCD_StructName
         GENERATED_BODY()
 };
 ```
+***
+
+## Estruturação de Classes:
+
