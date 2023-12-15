@@ -29,9 +29,10 @@ private:
 
 - Variáveis do tipo atributo ou escopo de Métodos:
 ```cpp
-void MyClass::MyFirstMethod(int ParamVariable)   // Variáveis do tipo atributo de métodos deverão seguir a padronização "PascalCase"
+// Variáveis do tipo atributo de métodos deverão seguir a padronização "PascalCase"
+void MyClass::MyFirstMethod(int ParamVariable)
 {
-	int MethodVariable = ParamVariable * 5;  // Variáveis de escopo de métodos deverão seguir a padronização "PascalCase"
+	int MethodVariable;  // Variáveis de escopo de métodos devem seguir a padronização "PascalCase"
 }
 ```
 
