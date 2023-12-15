@@ -111,7 +111,8 @@ protected:
    seguir a ordem de encapsulamento public, private e protected. Cada grupamento de encapsulamento deve ser 
    separado por 1 linha de espaço, com os membros sem espaçamento entre si. */
 public:
-        // Métodos Construtores e Reservados deverão ser os primeiros métodos a aparecer e devem ser separados dos demais grupos.
+        /* Métodos Construtores e Reservados deverão ser os primeiros métodos a aparecer e devem ser separados
+           dos demais grupos. */
 	AMeuAtor();
         virtual void BeginPlay() override;
         virtual void Tick(float DeltaTime) override;
