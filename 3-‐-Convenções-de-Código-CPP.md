@@ -10,11 +10,11 @@ public:
 	int publicVariable;
 
 private:
-	// Variáveis do tipo privada deverão seguir a padronização "camelCase" contendo um "_" antes de seu nome.
+	// Variáveis do tipo privada deverão seguir a padronização "camelCase" contendo um "_" antes do nome.
 	float _privateVariable;
 
 protected:
-	// Variáveis do tipo protegida deverão seguir a padronização "PascalCase" contendo um "_" antes de seu nome.
+	// Variáveis do tipo protegida deverão seguir a padronização "PascalCase" contendo um "_" antes do nome.
 	double _ProtectedVariable;
 
 
@@ -38,9 +38,9 @@ void MyClass::MyFirstMethod(int ParamVariable)   // Variáveis do tipo atributo 
 
 - Classes:
 ```cpp
-/* O nome das classes deve ser igual ao do arquivo CPP no projeto "Lembrando que a prórpia Unreal adiciona letras ao início 
-do nome utilizadas para identificação como o 'A' que é identificador para classes do tipo Actor", contendo a TAG_ referente 
-ao tipo de classe e seguindo a padronização "PascalCase" */
+/* O nome das classes deve ser igual ao do arquivo CPP no projeto "Lembrando que a prórpia Unreal 
+adiciona letras ao início do nome utilizadas para identificação como o 'A' que é identificador para 
+classes do tipo Actor", contendo a TAG_ referente ao tipo de classe e seguindo a padronização "PascalCase" */
 UCLASS()
 class MODULENAME_API ACD_MyActorClass: public AActor
 {
