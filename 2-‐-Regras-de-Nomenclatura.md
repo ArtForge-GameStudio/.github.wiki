@@ -154,6 +154,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 
 ## User Interface
 * Font: `F_`
+* Image: `IMG_`
 * Slate Brush: `SLB_`
 * Slate Vector Art Data: `SVAD_`
 * Slate Widget Style: `SWS_`
