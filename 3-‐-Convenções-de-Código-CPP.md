@@ -86,8 +86,9 @@ class SEUPROJETO_API AMeuAtor : public AActor
 {
 	GENERATED_BODY() // A Macro de Linker deve ser o primeiro elemento da classe
 
-/* Após a macro, deve seguir todas as variáveis da classe seguindo a ordem de encapsulamento public, private e protected.
-   Os encapsulamentos devem ter separação entre si por 1 linha de espaço, com seus elementos sem separação entre eles. */
+/* Após a macro, deve seguir todas as variáveis da classe seguindo a ordem de encapsulamento 
+   public, private e protected. Os encapsulamentos devem ter separação entre si por 1 linha de 
+   espaço, com seus elementos sem separação entre eles. */
 public: 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	int publicVariable1;
