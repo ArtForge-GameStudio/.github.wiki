@@ -1,7 +1,7 @@
 ***
 ![image](https://github.com/ArtForge-GameStudio/.github/assets/14657360/b3529c69-0cc0-401b-a97b-b20ef12da1c8)
-# Regras de Nomenclatura
 Para facilitar a organização e localização dos arquivos dentro do projeto, utilizamos as regras de convenção húngara adotadas pela própria EpicGames. Como tal, todo arquivo tem uma **TAG** antes de seu nome que é utilizada para diferenciar o arquivo pelo seu tipo de utilização, exemplo: `T_TexturaObjeto01`.
+***
 
 ## Props Models
 * Static Meshes: `SM_`
@@ -30,6 +30,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Control Rig Shape Library: `CRSL_`
 * IK Rig: `IK_`
 * IK Retargeter: `RTG_`
+* Sub UV Animation: `SUVA_`
 
 ## Materials Shaders
 * Material Function: `MF_`
@@ -117,10 +118,44 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Landscape Grass Type: `LGT_`
 * Static Mesh Foliage: `SMF_`
 
+## Miscellaneous
+* Composite Curve Table: `CCT_`
+* Composite Data Table: `CDT_`
+* Curve: `C_`
+* Curve Atlas: `CA_`
+* Curve Table: `CT_`
+* Data Asset: `DA_`
+* Data Layer: `DL_`
+* Data Table: `DT_`
+* Haptic Feedback Buffer: `HFB_`
+* Haptic Feedback Curve: `HFC_`
+* Haptic Feedback Sound Wave: `HFSW_`
+* HLOD Layer: `HLOD_`
+* Interchange Import Test Plan: `IITP_`
+* Interchange Pipeline: `IP_`
+* Interchange Python Pipeline: `IPP_`
+* Preview Mesh Collection: `PMC_`
+* Touch Interface Setup: `TIS_`
 
+# Programming
+* C++ Code: `CD_`
+* C++ Interface: `ICD_`
+* C++ Enum: `ECD_`
+* C++ Struct: `SCD_`
+* Blueprint Class: `BP_`
+* Blueprint Function Library: `FLBP_`
+* Blueprint Interface: `IBP_`
+* Blueprint Macro Library: `MLBP_`
+* Enumeration: `EBP_`
+* Interchange Blueprint Pipeline Base: `IPBBP_`
+* Structure: `SBP_`
+* String Table: `STBP_`
+* Object Library: `OL_`
 
-
+# User Interface
+* Font: `F_`
+* Slate Brush: `SLB_`
+* Slate Vector Art Data: `SVAD_`
+* Slate Widget Style: `SWS_`
+* Widget Blueprint: `UI_`
 ***
-![image](https://github.com/ArtForge-GameStudio/.github/assets/14657360/cd89bddb-69fe-424d-8326-48bc4b31ea4c)
-# Convenções de Código C++
-
