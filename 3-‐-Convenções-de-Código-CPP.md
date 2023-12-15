@@ -79,4 +79,54 @@ struct FSCD_StructName
 ***
 
 ## Estruturação de Classes:
+Segue abaixo um exemplo da estruturação de código de classes do projeto.
+```cpp
+UCLASS()
+class SEUPROJETO_API AMeuAtor : public AActor
+{
+	GENERATED_BODY() // A Macro de Linker deve ser o primeiro elemento da classe
 
+/* Após a macro, deve seguir todas as variáveis da classe seguindo a ordem de encapsulamento public, private e protected.
+   Os encapsulamentos devem ter separação entre si por 1 linha de espaço, com seus elementos sem separação entre eles. */
+public: 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	int publicVariable1;
+        UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	int publicVariable2;
+
+private:
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly)
+	FString _privateVariable;
+
+protected:
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly)
+	float _ProtectedVariable1;
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly)
+	float _ProtectedVariable2;
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly)
+	float _ProtectedVariable3;
+
+
+/* Após as variáveis, segue o grupo de métodos da classe que devem ser separados das variáveis por 2 linhas
+   seguir a ordem de encapsulamento public, private e protected. Cada grupamento de encapsulamento deve ser 
+   separado por 1 linha de espaço, com os membros sem espaçamento entre si. */
+public:
+        // Métodos Construtores e Reservados deverão ser os primeiros métodos a aparecer e devem ser separados dos demais grupos.
+	AMeuAtor();
+        virtual void BeginPlay() override;
+        virtual void Tick(float DeltaTime) override;
+
+
+/* Demais métodos devem ser separados dos métodos especiais por 2 linhas. */
+public:
+	UFUNCTION(BlueprintCallable)
+	void MethodExemple1(int Parameter);
+	UFUNCTION(BlueprintCallable)
+	bool MethodExemple2(bool bParameter);
+
+private:
+       UFUNCTION(BlueprintCallable)
+       void MethodExemple3(int Parameter);
+};
+```
+***
