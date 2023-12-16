@@ -82,6 +82,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Physics Asset: `PA_`
 
 ## Audio
+* Sound Wave: `SW_`
 * MetaSound Source: `MTS_`
 * Sound Cue: `SCU_`
 * Synesthesia NRT: `NRT_`
@@ -143,6 +144,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * C++ Enum: `ECD_`
 * C++ Struct: `SCD_`
 * Blueprint Class: `BP_`
+* GameMode: `GM_`
 * Blueprint Function Library: `FLBP_`
 * Blueprint Interface: `IBP_`
 * Blueprint Macro Library: `MLBP_`
@@ -151,6 +153,10 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Structure: `SBP_`
 * String Table: `STBP_`
 * Object Library: `OL_`
+* Behavior Tree: `BT_`
+* Blackboard: `B_`
+* Environment Query `EQ_`
+
 
 ## User Interface
 * Font: `F_`
