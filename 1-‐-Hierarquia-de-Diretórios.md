@@ -10,13 +10,16 @@ ProjectRoot
 ├── Content
 │   ├── Assets
 │   │   ├── Animations
-│   │   │   ├── BaseMovimentation
-│   │   │   │   ├── [] AN_PlayerIdle
-│   │   │   │   └── [] ...
-│   │   │   ├── Combat
-│   │   │   ├── Climbing
-│   │   │   ├── Dialogues
-│   │   │   ├── Interactions
+│   │   │   ├── Player
+│   │   │   │   ├── BaseMovimentation
+│   │   │   │   │   ├── [] AN_PlayerIdle
+│   │   │   │   │   └── [] ...
+│   │   │   │   ├── Combat
+│   │   │   │   ├── Climbing
+│   │   │   │   ├── Dialogues
+│   │   │   │   ├── Interactions
+│   │   │   │   └── ...
+│   │   │   ├── NPC_Merchant
 │   │   │   └── ...
 │   │   ├── Models
 │   │   │   ├── Architectures
