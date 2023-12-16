@@ -76,6 +76,17 @@ struct FSCD_StructName
         GENERATED_BODY()
 };
 ```
+
+
+- Namespaces
+```cpp
+/* O nome das namespace devem seguir a padronização "SNAKE_CASE" tendo todas as letras em caixa alta */
+namespace MY_NAMESPACE
+{
+    // Função ou Classes no namespace seguem a padronização "PascalCase" 
+    void MinhaFuncao();
+}
+```
 ***
 
 ## Estruturação de Classes:
