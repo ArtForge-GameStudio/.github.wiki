@@ -23,7 +23,10 @@ protected:
 private:
 	/* Variáveis do tipo booleanas deverão seguir o mesmo princípio das anteriores de acordo ao 
            encapsulamento, com a adição de um "b" como primeira letra do nome.*/
-	bool _bprivateVariable;
+	bool _bprivateBoolVariable;
+
+protected:
+        bool _bProtectedBoolVariable;
 ```
 
 
