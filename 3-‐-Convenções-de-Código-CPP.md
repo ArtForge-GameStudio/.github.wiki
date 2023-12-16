@@ -123,7 +123,7 @@ protected:
 
 
 /* Após as variáveis, segue o grupo de métodos da classe que devem ser separados das variáveis por 2 linhas
-   seguir a ordem de encapsulamento public, private e protected. Cada grupamento de encapsulamento deve ser 
+   seguindo a ordem de encapsulamento public, private e protected. Cada grupamento de encapsulamento deve ser 
    separado por 1 linha de espaço, com os membros sem espaçamento entre si. */
 public:
         /* Métodos Construtores e Reservados deverão ser os primeiros métodos a aparecer e devem ser separados
