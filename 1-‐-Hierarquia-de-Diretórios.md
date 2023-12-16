@@ -137,9 +137,9 @@ ProjectRoot
 │       │   └── Public
 │       ├── Combat_MODULE
 │       └── ...
-├── .gitignore
-├── .gitattributes
-├── LICENSE
-└── README
+├── [] .gitignore
+├── [] .gitattributes
+├── [] LICENSE
+└── [] README
 ```
 ***
