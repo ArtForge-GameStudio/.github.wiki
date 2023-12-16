@@ -4,7 +4,7 @@
 A organização da estrutura de arquivos e pastas desempenha um papel crucial na eficiência e na facilidade de manutenção. A hierarquia bem organizada não apenas facilita a navegação, mas também otimiza o fluxo de trabalho e a colaboração entre membros da equipe. Segue abaixo a estrutura de diretórios dos nossos projetos.
 ***
 
-## Hierarquia de Diretórios
+## Estrutura de Diretórios Utilizada
 ```
 ProjectRoot
 ├── Content
@@ -101,30 +101,42 @@ ProjectRoot
 │   │   └── UILevels
 │   │       ├── [] UMAP_MainMenu
 │   │       └── ...
-│   └── VFX
-│       ├── Particles
-│       │   ├── Explosion01
-│       │   │   ├── [] NE_Explosion01
-│       │   │   ├── [] T_Explosion01_Particle01
-│       │   │   └── ...
+│   ├── VFX
+│   │   ├── Particles
+│   │   │   ├── Explosion01
+│   │   │   │   ├── [] NE_Explosion01
+│   │   │   │   ├── [] T_Explosion01_Particle01
+│   │   │   │   └── ...
+│   │   │   └── ...
+│   │   └── Shaders
+│   │       ├── Materials
+│   │       │   ├── [] M_MaterialMaster01
+│   │       │   └── ...
+│   │       ├── MaterialFunctions
+│   │       │   ├── AssetMaterial
+│   │       │   │   ├── [] MF_BlendNoise
+│   │       │   │   └── ...
+│   │       │   ├── COMMON
+│   │       │   │   ├── [] MF_UVTileFunction
+│   │       │   │   └── ...
+│   │       │   ├── RiverMaterial
+│   │       │   └── ...
+│   │       └── SourceTextures
+│   │           ├── [] T_MipMapChecker
+│   │           ├── [] T_Checker2k
+│   │           └── ...
+│   └── C++ Classes
+│       ├── ProjectName
+│       │   ├── [] GMCD_CppGameMode_DEFAULT
 │       │   └── ...
-│       └── Shaders
-│           ├── Materials
-│           │   ├── [] M_MaterialMaster01
-│           │   └── ...
-│           ├── MaterialFunctions
-│           │   ├── AssetMaterial
-│           │   │   ├── [] MF_BlendNoise
-│           │   │   └── ...
-│           │   ├── COMMON
-│           │   │   ├── [] MF_UVTileFunction
-│           │   │   └── ...
-│           │   ├── RiverMaterial
-│           │   └── ...
-│           └── SourceTextures
-│               ├── [] T_MipMapChecker
-│               ├── [] T_Checker2k
-│               └── ...
+│       ├── Climb_MODULE
+│       │   ├── Private
+│       │   │   ├── [] CD_PlayerCharacter
+│       │   │   ├── [] ICD_PlayerCombat
+│       │   │   └── ...
+│       │   └── Public
+│       ├── Combat_MODULE
+│       └── ...
 ├── .gitignore
 ├── .gitattributes
 ├── LICENSE
