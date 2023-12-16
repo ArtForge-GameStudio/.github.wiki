@@ -164,5 +164,6 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Slate Brush: `SLB_`
 * Slate Vector Art Data: `SVAD_`
 * Slate Widget Style: `SWS_`
+* Level: `UMAP_`
 * Widget Blueprint: `UI_`
 ***
