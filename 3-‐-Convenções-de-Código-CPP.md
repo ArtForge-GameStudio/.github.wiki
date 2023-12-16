@@ -81,7 +81,7 @@ struct FSCD_StructName
 ```
 
 
-- Namespaces
+- Namespaces:
 ```cpp
 /* O nome das namespace devem seguir a padronização "SNAKE_CASE" tendo todas as letras em caixa alta */
 namespace MY_NAMESPACE
