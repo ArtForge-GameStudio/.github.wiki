@@ -143,6 +143,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * C++ Interface: `ICD_`
 * C++ Enum: `ECD_`
 * C++ Struct: `SCD_`
+* C++ GameMode: `GMCD_`
 * Blueprint Class: `BP_`
 * GameMode: `GM_`
 * Blueprint Function Library: `FLBP_`
