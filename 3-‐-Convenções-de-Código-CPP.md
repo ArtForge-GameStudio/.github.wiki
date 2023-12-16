@@ -96,7 +96,7 @@ namespace MY_NAMESPACE
 Segue abaixo um exemplo da estruturação de código de classes do projeto.
 ```cpp
 UCLASS()
-class SEUPROJETO_API AMeuAtor : public AActor
+class SEUPROJETO_API ACD_MyActorClass : public AActor
 {
 	GENERATED_BODY() // A Macro de Linker deve ser o primeiro elemento da classe
 
@@ -128,13 +128,22 @@ protected:
 public:
         /* Métodos Construtores e Reservados deverão ser os primeiros métodos a aparecer e devem ser separados
            dos demais grupos. */
-	AMeuAtor();
+	ACD_MyActorClass();
         virtual void BeginPlay() override;
         virtual void Tick(float DeltaTime) override;
 
 
 /* Demais métodos devem ser separados dos métodos especiais por 2 linhas. */
 public:
+        // Métodos do tipo Setters, Getters ou inline devem ser os primeiros da lista e devem seguir a ordem Setters, Getters e inline
+	UFUNCTION(BlueprintCallable)
+	void SetHPValue(int Parameter);
+        UFUNCTION(BlueprintCallable)
+        int GetHPValue();
+        inline int Multiply(int ValueX, int ValueY) const;
+        inline float Subtract(float ValueX, float ValueY) const;
+
+        // Demais métodos devem ser separados dos Setters e Getters por 1 linha.
 	UFUNCTION(BlueprintCallable)
 	void MethodExemple1(int Parameter);
 	UFUNCTION(BlueprintCallable)
@@ -144,5 +153,12 @@ private:
        UFUNCTION(BlueprintCallable)
        void MethodExemple3(int Parameter);
 };
+
+/* Implementação de métodos do tipo inline devem ser feitas no próprio arquivo de cabeçalho abaixo da 
+classe com 1 linha de espaçamento, e não devem ter espaçamento entre si. */
+inline int ACD_MyActorClass::Multiply(int ValueX, int ValueY) const
+{ return ValueX * ValueY; }
+inline float ACD_MyActorClass::Subtract(float ValueX, float ValueY) const
+{ return ValueX - ValueY; }
 ```
 ***
