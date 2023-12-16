@@ -135,7 +135,8 @@ public:
 
 /* Demais métodos devem ser separados dos métodos especiais por 2 linhas. */
 public:
-        // Métodos do tipo Setters, Getters ou inline devem ser os primeiros da lista e devem seguir a ordem Setters, Getters e inline
+        /* Métodos do tipo Setters, Getters ou inline devem ser os primeiros da lista e devem seguir a 
+           ordem Setters, Getters e inline */
 	UFUNCTION(BlueprintCallable)
 	void SetHPValue(int Parameter);
         UFUNCTION(BlueprintCallable)
