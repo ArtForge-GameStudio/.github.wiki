@@ -116,23 +116,28 @@ ProjectRoot
 │   │   │   │   ├── [] T_Explosion01_Particle01
 │   │   │   │   └── ...
 │   │   │   └── ...
-│   │   └── Shaders
-│   │       ├── Materials
-│   │       │   ├── [] M_MaterialMaster01
+│   │   ├── Shaders
+│   │   │   ├── Materials
+│   │   │   │   ├── [] M_MaterialMaster01
+│   │   │   │   └── ...
+│   │   │   ├── MaterialFunctions
+│   │   │   │   ├── AssetMaterial
+│   │   │   │   │   ├── [] MF_BlendNoise
+│   │   │   │   │   └── ...
+│   │   │   │   ├── COMMON
+│   │   │   │   │   ├── [] MF_UVTileFunction
+│   │   │   │   │   └── ...
+│   │   │   │   ├── RiverMaterial
+│   │   │   │   └── ...
+│   │   │   └── SourceTextures
+│   │   │       ├── [] T_MipMapChecker
+│   │   │       ├── [] T_Checker2k
+│   │   │       └── ...
+│   │   └── LUTs
+│   │       ├── BLACK_LUTs
+│   │       │   ├── [] LUT_Black01
 │   │       │   └── ...
-│   │       ├── MaterialFunctions
-│   │       │   ├── AssetMaterial
-│   │       │   │   ├── [] MF_BlendNoise
-│   │       │   │   └── ...
-│   │       │   ├── COMMON
-│   │       │   │   ├── [] MF_UVTileFunction
-│   │       │   │   └── ...
-│   │       │   ├── RiverMaterial
-│   │       │   └── ...
-│   │       └── SourceTextures
-│   │           ├── [] T_MipMapChecker
-│   │           ├── [] T_Checker2k
-│   │           └── ...
+│   │       └── ...
 │   └── C++ Classes
 │       ├── ProjectName
 │       │   ├── [] GMCD_CppGameMode_DEFAULT
