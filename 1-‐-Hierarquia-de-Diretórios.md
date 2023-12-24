@@ -72,6 +72,11 @@ ProjectRoot
 │   │   │   └── ...
 │   │   ├── NPCs
 │   │   └── Player
+│   ├── Developers
+│   │   ├── YourUserName
+│   │   │   ├── [] BP_TestObject01
+│   │   │   └── ...
+│   │   └── ...
 │   ├── GameModes
 │   │   ├── Gameplay
 │   │   │   ├── [] GM_PlayerGameMode_DEFAULT
