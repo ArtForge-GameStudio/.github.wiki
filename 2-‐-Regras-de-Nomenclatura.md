@@ -54,6 +54,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Volume Texture: `VLT_`
 
 ## FX
+* PostProcess LUTs: `LUT_`
 * Niagara Emitter: `NE_`
 * Niagara System: `NS_`
 * Niagara Effect Type: `NFT_`
