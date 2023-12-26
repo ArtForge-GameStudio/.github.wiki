@@ -93,10 +93,10 @@ ProjectRoot
 │   │   ├── [] T_SplashProject
 │   │   └── ...
 │   ├── Sounds
-│   │   ├── SFX
-│   │   │   ├── [] SW_Explosion01
+│   │   ├── OST
+│   │   │   ├── [] OST_MainMenu
 │   │   │   └── ...
-│   │   └── STO
+│   │   └── SFX
 │   ├── Scenes
 │   │   ├── MapLevels
 │   │   │   ├── Level01
