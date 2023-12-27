@@ -139,6 +139,12 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Preview Mesh Collection: `PMC_`
 * Touch Interface Setup: `TIS_`
 
+## Input
+* Input Actions: `IA_`
+* Input Mapping Context: `IMC_`
+* Force Feedback Attenuation `FFA_`
+* Force Feedback Effect: `FFE_`
+
 ## Programming
 * C++ Code: `CD_`
 * C++ Interface: `ICD_`
