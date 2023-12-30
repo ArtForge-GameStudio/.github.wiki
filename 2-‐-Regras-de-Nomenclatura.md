@@ -80,7 +80,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Geometry Collection Cache: `GCC_`
 * Physical Material: `PM_`
 * Physical Material Mask: `PMM_`
-* Physics Asset: `PA_`
+* Physics Asset: `PHA_`
 
 ## Audio
 * Sound Wave: `SW_`
