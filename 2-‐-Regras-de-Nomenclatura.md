@@ -162,6 +162,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Structure: `SBP_`
 * String Table: `STBP_`
 * Object Library: `OL_`
+* Editor Utility Blueprint: `EUBP_`
 * Behavior Tree: `BT_`
 * Blackboard: `B_`
 * Environment Query `EQ_`
