@@ -125,6 +125,7 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Composite Data Table: `CDT_`
 * Curve: `C_`
 * Curve Atlas: `CA_`
+* Color Curve: `CC_`
 * Curve Table: `CT_`
 * Data Asset: `DA_`
 * Data Layer: `DL_`
