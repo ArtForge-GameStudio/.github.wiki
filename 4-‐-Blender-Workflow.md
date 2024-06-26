@@ -45,6 +45,7 @@ Lembre-se que para exportar o modelo em um aarquivo de formato FBX, o pivot do m
 1. selecione todo o modelo que deseja exportar, junto com as malhas UCX que o compoem;
 2. Navegue até a Aba:  File > Export > FBX;
 3. Siga as configurações apresentadas na imagem ao lado como padrão de exportação:
+4. Nomeio o arquivo FBX com base nas **Regras de Nomenclatura** presente na sessão Regras de Nomenclatura do Wiki.
 <br clear="right"/>
 
 
