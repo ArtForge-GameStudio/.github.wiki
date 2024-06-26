@@ -1,6 +1,19 @@
 ***
 ![image](https://github.com/ArtForge-GameStudio/.github/assets/14657360/b3529c69-0cc0-401b-a97b-b20ef12da1c8)
 Para facilitar a organização e localização dos arquivos dentro do projeto, utilizamos as regras de convenção húngara adotadas pela própria EpicGames. Como tal, todo arquivo tem uma **TAG** antes de seu nome que é utilizada para diferenciar o arquivo pelo seu tipo de utilização, exemplo: `T_TexturaObjeto01`.
+<br /><br />
+
+Para nomeação dos componentes siga a seguinte composição: **(SUFIXO)_(NomeDoObjeto)(Numeração)_(LetraDeVariação)**.
+* **SUFIXO:** Corresponde a uma TAG das presentes abaixo.
+* **NomeDoObjeto:** Corresponde ao nome do objeto em si.
+* **Numeração:** Presente quando existe mais de um tipo do mesmo objeto. Deve se usar numeração como: 00, 01, 15 e etc...
+* **LetraDeVariação:** Presente quando existe variação do mesmo objeto como por exemplo um objeto em estado perfeito, danificado e destruido. Deve-se usar letras em maiúsculo como: A, B, C e etc...
+<br /><br />
+
+Exemplos: 
+* SM_WoodCrateSmall01
+* M_BarrelLarge03_B
+* T_Castle01_WallA_NM
 ***
 
 ## Props Models
@@ -11,6 +24,13 @@ Para facilitar a organização e localização dos arquivos dentro do projeto, u
 * Material Instance: `MI_`
 * Skeleton: `SK_`
 * Skeletal Meshes: `SKM_`
+
+## PBR Texture prefix:
+* Albedo Map: `_AL`
+* Normal Map: `_NM`
+* ChannelPack Map: `_CP`
+* Height Map: `_HG`
+* Mask Map: `_MK`
 
 ## Animation
 * Animations: `AN_`
