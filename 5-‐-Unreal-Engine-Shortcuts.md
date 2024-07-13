@@ -18,7 +18,7 @@ Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que pod
 * **Pressed RMB + Q**: Move a câmera para Baixo
 * **Pressed RMB + E**: Move a câmera para Cima
 * **Press F**: Movimenta a viewport para focar o Actor selecionado
-* ** Pressed Ctrl + L + Move Mouse**: Rotaciona a Directional Light da cena para uma direção de acordo com a movimentação do mouse
+* **Pressed Ctrl + L + Move Mouse**: Rotaciona a Directional Light da cena para uma direção de acordo com a movimentação do mouse
 * **Pressed LMB**: Movimenta a viewport pela cena
 * **Pressed RMB**: Rotaciona a viewport usando a POSIÇÃO DA CÂMERA como pivot de rotação
 * **Pressed LMB + RMB** ou **Pressed MMB**: Translada a viewport nos eixos X e Y da tela
