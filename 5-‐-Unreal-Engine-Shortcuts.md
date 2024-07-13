@@ -3,12 +3,14 @@
 
 Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que podem ser utilizados para facilitar o workflow e desenvolvimento do projeto. A lista contem os principais shortcuts para o Level Editor e pode ser atualizado para demais editores como Blueprints e Materials.
 
+* **Press**: Pressione
+* **Pressed**: Mantenha pressionado
 * **LMB**: Left Mouse Button
 * **RMB**: Right Mouse Button
 * **MMB**: Middle Mouse Button
 ***
 
-## Movimentação da Viewport
+## Manipulação da Viewport
 * **Pressed RMB + W**: Move a câmera para Frente
 * **Pressed RMB + S**: Move a câmera para Trás
 * **Pressed RMB + A**: Move a câmera para Esquerda
@@ -22,6 +24,17 @@ Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que pod
 * **Pressed Alt + LMB**: Rotaciona a viewport usando o CENTRO DA TELA como pivot de rotação
 * **Pressed RMB + Z**: Zoon Out temporário na câmera
 * **Pressed RMB + C**: Zoon In temporário na câmera
+* **Press Alt + G**: Muda a viewport para modo de visão em Perspectiva
+* **Press Alt + J**: Muda a viewport para modo de visão em Topo
+* **Press Alt + Shift + J**: Muda a viewport para modo de visão em Inferior
+* **Press Alt + K**: Muda a viewport para modo de visão em Esquerda
+* **Press Alt + Shift + K**: Muda a viewport para modo de visão em Direita
+* **Press Alt + H**: Muda a viewport para modo de visão em Frente
+* **Press Alt + Shift + H**: Muda a viewport para modo de visão em Atrás
+* **Press Alt + 4**: Muda o shading da viewport para modo Lit
+* **Press Alt + 3**: Muda o shading da viewport para modo Unlit
+* **Press Alt + 2**: Muda o shading da viewport para modo Wireframe
+
 
 ## Manipulação de Actors
 * **Pressed Ctrl + LMB**: Translada o Actor selecionado no eixo X
@@ -31,4 +44,12 @@ Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que pod
 * **Pressed Alt + Gizmo(X,Y,Z)**: Duplica e movimenta a cópia do Actor selecionado para a direção do gizmo selecionado
 * **Pressed Alt + Shift + Gizmo(X,Y,Z)**: Duplica e movimenta a cópia do Actor selecionado junto com a câmera para a direção do gizmo selecionado
 * **Press End**: Desce o Actor no eixo Z até que ele colida com algum outro Actor abaixo dele ou quando sua posição em Z chegue a 0 no World Position Z
+* **Press Q**: Modo de seleção de actor
+* **Press W**: Modo de translação de actor
+* **Press E**: Modo de rotação de actor
+* **Press R**: Modo de escalonamento de actor
+* **Press Ctrl + ´**: Intercala entre coordenada Local e Global
+* **Press H**: Esconde actor selecionado
+* **Press Ctrl + H**: Mostra todos os actors escondidos
+
 ***
