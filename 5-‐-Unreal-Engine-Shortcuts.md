@@ -51,5 +51,7 @@ Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que pod
 * **Press Ctrl + ´**: Intercala entre coordenada Local e Global
 * **Press H**: Esconde actor selecionado
 * **Press Ctrl + H**: Mostra todos os actors escondidos
+* **Pressed V + Gizmo(X,Y,Z)**: Translada o actor com o snapping ativado
+* **Pressed Alt + V + Gizmo(CenterBall)**: Muda a posição do pivot do actor temporariamente para uma posição aos pontos de snapping
 
 ***
