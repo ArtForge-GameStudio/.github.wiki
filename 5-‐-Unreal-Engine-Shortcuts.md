@@ -1,0 +1,34 @@
+***
+![image](https://github.com/ArtForge-GameStudio/.github/assets/14657360/b3529c69-0cc0-401b-a97b-b20ef12da1c8)
+
+Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que podem ser utilizados para facilitar o workflow e desenvolvimento do projeto. A lista contem os principais shortcuts para o Level Editor e pode ser atualizado para demais editores como Blueprints e Materials.
+
+* **LMB**: Left Mouse Button
+* **RMB**: Right Mouse Button
+* **MMB**: Middle Mouse Button
+***
+
+## Movimentação da Viewport
+* **Pressed RMB + W**: Move a câmera para Frente
+* **Pressed RMB + S**: Move a câmera para Trás
+* **Pressed RMB + A**: Move a câmera para Esquerda
+* **Pressed RMB + D**: Move a câmera para Direita
+* **Pressed RMB + Q**: Move a câmera para Baixo
+* **Pressed RMB + E**: Move a câmera para Cima
+* **Press F**: Movimenta a viewport para focar o Actor selecionado
+* **Pressed LMB**: Movimenta a viewport pela cena
+* **Pressed RMB**: Rotaciona a viewport usando a POSIÇÃO DA CÂMERA como pivot de rotação
+* **Pressed LMB + RMB** ou **Pressed MMB**: Translada a viewport nos eixos X e Y da tela
+* **Pressed Alt + LMB**: Rotaciona a viewport usando o CENTRO DA TELA como pivot de rotação
+* **Pressed RMB + Z**: Zoon Out temporário na câmera
+* **Pressed RMB + C**: Zoon In temporário na câmera
+
+## Manipulação de Actors
+* **Pressed Ctrl + LMB**: Translada o Actor selecionado no eixo X
+* **Pressed Ctrl + RMB**: Translada o Actor selecionado no eixo Y
+* **Pressed Ctrl + MMB**: Translada o Actor selecionado no eixo Z
+* **Pressed Shift + Gizmo(X,Y,Z)**: Translada o Actor junto com a câmera para a direção do gizmo selecionado
+* **Pressed Alt + Gizmo(X,Y,Z)**: Duplica e movimenta a cópia do Actor selecionado para a direção do gizmo selecionado
+* **Pressed Alt + Shift + Gizmo(X,Y,Z)**: Duplica e movimenta a cópia do Actor selecionado junto com a câmera para a direção do gizmo selecionado
+* **Press End**: Desce o Actor no eixo Z até que ele colida com algum outro Actor abaixo dele ou quando sua posição em Z chegue a 0 no World Position Z
+***
