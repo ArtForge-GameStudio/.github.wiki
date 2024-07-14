@@ -39,7 +39,7 @@ No geral, garanta que a malha UCX siga as seguintes regras:
 
 # Export Static Mesh
 <img align="right" src="https://github.com/ArtForge-GameStudio/.github/assets/14657360/7fce6472-009b-4443-88ae-6eaa86798c5b">
-Lembre-se que para exportar o modelo em um aarquivo de formato FBX, o pivot do modelo deve estar sempre posicionado no centro do mundo. Siga as seguintes instruções para exportação:
+Lembre-se que para exportar o modelo em um aarquivo de formato FBX, o pivot do modelo deve estar sempre posicionado no centro do mundo e a orientação do modelo deve estar correta, seguindo a orientação do próprio World Space do Blender. Siga as seguintes instruções para exportação:
 <br /><br />
 
 1. selecione todo o modelo que deseja exportar, junto com as malhas UCX que o compoem;
