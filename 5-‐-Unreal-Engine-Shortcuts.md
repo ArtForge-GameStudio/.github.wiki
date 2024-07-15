@@ -23,6 +23,7 @@ Segue abaixo uma pequena lista com diversos shortcuts da Unreal Engine 5 que pod
 * **Pressed RMB**: Rotaciona a viewport usando a POSIÇÃO DA CÂMERA como pivot de rotação
 * **Pressed LMB + RMB** ou **Pressed MMB**: Translada a viewport nos eixos X e Y da tela
 * **Pressed Alt + LMB**: Rotaciona a viewport usando o CENTRO DA TELA como pivot de rotação
+* **Pressed Alt + RMB**: Quando um objeto estiver selecionado esse shortcut funciona como zoon permanente na câmera
 * **Pressed RMB + Z**: Zoon Out temporário na câmera
 * **Pressed RMB + C**: Zoon In temporário na câmera
 * **Press Alt + G**: Muda a viewport para modo de visão em Perspectiva
