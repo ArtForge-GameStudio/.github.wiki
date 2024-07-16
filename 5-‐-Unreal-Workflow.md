@@ -70,3 +70,12 @@ Para adicionar materiais aos modelos 3D, siga as instruções apresentadas abaix
 
 # Skeletal Mesh Configuration
 
+
+# Level Instance
+Assista ao seguinte vídeo sobre o uso do Level Instance:
+[![Video Thumbnail](https://github.com/user-attachments/assets/0ab05384-bfe5-4cf1-ac67-092229f2cec1)](https://youtu.be/MOIXPN_IUkw)
+
+Procedimentos para uso nos projetos:
+1. Crie o PREFAB do Level Instance
+2. Defina o nome do prefab seguindo as Regras de Nomenclatura presentes no Wiki
+3. Salve na pasta respectiva seguindo a Estrutura de Diretórios presente no Wiki
