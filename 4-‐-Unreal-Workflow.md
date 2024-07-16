@@ -12,6 +12,8 @@ Ao importar o arquivo FBX siga as instruções apresentadas abaixo para importa�
 
 # Import Textures
 Ao importar os mapas das texturas siga as instruções apresemtadas abaixo para importação:
+
+**OBS:** O ChannelPack Map deve ser configurado seguindo a seguinte ordem de mapas em seus respectivos canais RGB: `MRAO` (Metallic, Roughness, Ambient Occlusion)
 <br /><br />
 
 1. Adicione as pastas respectivas para a textura que será importada, lembre-se de seguir a estrutura de diretórios apresentada no Wiki;
@@ -43,7 +45,7 @@ Ao importar os mapas das texturas siga as instruções apresemtadas abaixo para 
 
   * **Mask Map:**
     * **Texture Group**: Selecione um grupo de acordo com o tipo de objeto: `World, Character, Weapon, Vehicle, Effects, UI`.
-    * **Compression Settings:** `Mask (no sRGB)`.
+    * **Compression Settings:** `Mask (no sRGB)` ou `Grayscale (G8/16, RGB8 sRGB)`.
     * **sRGB:** `Disable`.
     * **Filter:** `Default (from Texture Group)` or `Tri-linear`.
 <br /><br />
