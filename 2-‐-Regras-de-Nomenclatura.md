@@ -191,6 +191,7 @@ Exemplos:
 ## User Interface
 * Font: `F_`
 * Image: `IMG_`
+* Icon: `ICON_`
 * Slate Brush: `SLB_`
 * Slate Vector Art Data: `SVAD_`
 * Slate Widget Style: `SWS_`
