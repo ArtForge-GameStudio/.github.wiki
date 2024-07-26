@@ -63,6 +63,7 @@ Exemplos:
 * Surface Profile: `SFP_`
 
 ## Advanced Textures
+* Texture Light Profile: `TLP_`
 * 2D Array Render Target: `ART_`
 * Canvas Render Target: `CRT_`
 * Media Texture: `MT_`
