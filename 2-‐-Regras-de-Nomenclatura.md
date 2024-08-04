@@ -41,6 +41,9 @@ Exemplos:
 * Animation Sequence: `ANS_`
 * Animation Blueprint: `ABP_`
 * Blend Space: `BS_`
+* Pose Search Database: `PSD_`
+* Pose Search Normalization Set: `PSN_`
+* Pose Search Schema: `PSS_`
 * Mirror Data Table: `MDT_`
 * Pose Asset: `PA_`
 * Animation Sharing Setup: `ASH_`
@@ -148,6 +151,7 @@ Exemplos:
 * Curve Atlas: `CA_`
 * Color Curve: `CC_`
 * Curve Table: `CT_`
+* Chooser Table: `CHT`
 * Data Asset: `DA_`
 * Data Layer: `DL_`
 * Data Table: `DT_`
