@@ -13,9 +13,7 @@ Ao utilizar o Blender, é necessário fazer uma configuração na escala métric
 
 Caso seja necessário, aumente o valor do **End Clipping** da viewport na aba **View** como apresentado na imagem abaixo:
 
-![image](https://github.com/user-attachments/assets/7ccd0890-5470-4acd-a83c-540ee42a5966)
-
-
+![image](https://github.com/user-attachments/assets/e7a3bebd-a5a9-46ad-8fd9-b7b834b70be5)
 
 <br /><br />
 **OBS:** É recomendado a utilização do projeto Template disponível no Google Drive, pois ele já vem com as devidas configurações, assim como um modelo de personagem que pode ser utilizado como referência de escala.
