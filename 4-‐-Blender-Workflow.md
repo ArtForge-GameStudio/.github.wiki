@@ -1,7 +1,5 @@
 # Configuração Blender
-<img align="right" src="https://github.com/user-attachments/assets/9cb6a704-1c6b-43f8-8322-30a6b26d00a7">
-
-
+<img align="right" src="https://github.com/user-attachments/assets/de9595c2-3734-4764-8c65-0edab6f7975a">
 
 Ao utilizar o Blender, é necessário fazer uma configuração na escala métrica do projeto para que ela seja compatível com a escala utilizada na Unreal Engine. Siga as intruções abaixo para configurar o projeto, Ou utilize o projeto Template como modelo inicial para seu projeto de modelagem 3D disponível no [Google Drive](https://drive.google.com/drive/folders/1gY1r6lJN1Xj4Cu9CjfBBu8u8OHgpcKpV?usp=drive_link).
 <br /><br />
