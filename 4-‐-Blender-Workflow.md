@@ -13,7 +13,7 @@ Ao utilizar o Blender, é necessário fazer uma configuração na escala métric
 
 Caso seja necessário, aumente o valor do **End Clipping** da viewport na aba **View** como apresentado na imagem abaixo:
 
-![image](https://github.com/user-attachments/assets/298e1ba6-d5b6-492e-b81f-9895fb2a536d)
+![image](https://github.com/user-attachments/assets/7ccd0890-5470-4acd-a83c-540ee42a5966)
 
 
 
