@@ -1,5 +1,7 @@
 # Configuração Blender
-<img align="right" src="https://github.com/ArtForge-GameStudio/.github/assets/14657360/eb3fcb1c-8cc7-4e77-ba73-5a852572cfd0">
+<img align="right" src="https://github.com/user-attachments/assets/9cb6a704-1c6b-43f8-8322-30a6b26d00a7">
+
+
 
 Ao utilizar o Blender, é necessário fazer uma configuração na escala métrica do projeto para que ela seja compatível com a escala utilizada na Unreal Engine. Siga as intruções abaixo para configurar o projeto, Ou utilize o projeto Template como modelo inicial para seu projeto de modelagem 3D disponível no [Google Drive](https://drive.google.com/drive/folders/1gY1r6lJN1Xj4Cu9CjfBBu8u8OHgpcKpV?usp=drive_link).
 <br /><br />
@@ -7,9 +9,17 @@ Ao utilizar o Blender, é necessário fazer uma configuração na escala métric
 * Navegue até a aba **Scene**;
 * Busque por **Units**;
 * Marque a opção **Metric** em **Unit System**;
+* Defina a **Unit Scale** em **0.01**;
 * Defina o **Length** em **Centimeters**.
 <br /><br />
 
+Caso seja necessário, aumente o valor do **End Clipping** da viewport na aba **View** como apresentado na imagem abaixo:
+
+![image](https://github.com/user-attachments/assets/298e1ba6-d5b6-492e-b81f-9895fb2a536d)
+
+
+
+<br /><br />
 **OBS:** É recomendado a utilização do projeto Template disponível no Google Drive, pois ele já vem com as devidas configurações, assim como um modelo de personagem que pode ser utilizado como referência de escala.
 <br clear="right"/>
 
@@ -38,13 +48,14 @@ No geral, garanta que a malha UCX siga as seguintes regras:
 
 
 # Export Static Mesh
-<img align="right" src="https://github.com/ArtForge-GameStudio/.github/assets/14657360/7fce6472-009b-4443-88ae-6eaa86798c5b">
+<img align="right" src="https://github.com/user-attachments/assets/d2bb024a-4107-488a-8bd7-31142a4ef883">
+
 Lembre-se que para exportar o modelo em um aarquivo de formato FBX, o pivot do modelo deve estar sempre posicionado no centro do mundo e a orientação do modelo deve estar correta, seguindo a orientação do próprio World Space do Blender. Siga as seguintes instruções para exportação:
 <br /><br />
 
 1. selecione todo o modelo que deseja exportar, junto com as malhas UCX que o compoem;
 2. Navegue até a Aba:  File > Export > FBX;
-3. Siga as configurações apresentadas na imagem ao lado como padrão de exportação:
+3. Siga as configurações apresentadas na imagem ao lado como padrão de exportação:  **(Marcações em Amarelo são opcionais)**
 4. Nomeio o arquivo FBX com base nas **Regras de Nomenclatura** presente na sessão Regras de Nomenclatura do Wiki.
 <br clear="right"/>
 
